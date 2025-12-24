@@ -1,0 +1,14 @@
+🎮 Manual de Nuevos Gestos:
+CONTROL DE MÚSICA:
+
+🤏 Pinza (Índice + Pulgar): Control de Volumen (igual que antes).
+
+👊 Puño Cerrado: Play / Pausa (Alternar).
+
+🤙 Gesto "Surfero" (Shaka - Pulgar y Meñique extendidos): Siguiente Canción.
+
+LANZADOR DE APPS (Requieren mantener el gesto 1 segundo):
+
+✌️ Signo de la Paz (2 dedos): Abre Google.
+
+🤟 Tres dedos arriba: Abre Foobar2000.

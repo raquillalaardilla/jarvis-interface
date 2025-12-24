@@ -1,0 +1,7 @@
+pygame
+mediapipe
+opencv-python
+pyaudio
+Pillow
+pywin32
+pygetwindow
